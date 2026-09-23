@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "2d5bed1fd367711428979ec2",
+  "owner": "ureab8q9j",
+  "repo": "page-c84c97c506625aa6b2f617fd",
+  "title": "等雨停",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "c84c97c506625aa6b2f617fd",
+      "a": "等雨停",
+      "b": "机场官网线路发布页",
+      "entity": "等雨停",
+      "brand": "等雨停",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "3794dcc14c4538ec6105aed0edf5f895a8800517e2c08bf39544e842f3ab8acb",
+      "content": {
+        "primary_entity": "等雨停",
+        "keyword1": "等雨停",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "根据设备系统选择对应客户端，依照文档完成订阅导入与连接测试。",
+          "AI_CLIENTS_TITLE": "客户端选择建议",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选定套餐，再按步骤完成订阅配置。",
+          "AI_CLOSING_TITLE": "选好套餐，开始连接",
+          "AI_DESCRIPTION": "，等雨停提供基础版、旗舰版和团队版三档套餐，月付价格从 ¥15 到 ¥85，按年付费分别为 ¥150、¥350 和 ¥850。基础版每月 100GB 流量，支持 3 台设备；旗舰版每月 300GB，支持 5 台设备，带 IPLC 专线游戏加速；团队版每月 1000GB，支持 20 台设备，配备 VIP 高带宽节点与定制路由。选择时先看设备数量与月流量，再决定计费周期。",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台。同一时间在线的设备数量不要超过所选套餐上限，更换设备时先退出旧设备再登录新设备。",
+          "AI_FAQ_ANSWER_2": "基础版每月 100GB，旗舰版 300GB，团队版 1000GB。流量按自然月重置，日常浏览和视频用量不同，选套餐时可参考自己过去一个月的平均消耗。",
+          "AI_FAQ_ANSWER_3": "可以，三档套餐均提供按年付选项。基础版 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年。若长期使用，按年付费比月付更合适。",
+          "AI_FAQ_ANSWER_4": "旗舰版和团队版对 IPLC 专线和 VIP 节点做了线路优化，适合游戏、视频会议等对延迟敏感的场景。基础版使用普通线路节点池，适合日常浏览。",
+          "AI_FAQ_ANSWER_5": "在对应客户端中导入订阅链接后即可使用。若连接失败，先检查订阅是否更新，再确认设备系统时间是否准确，最后尝试切换节点。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "一个账号可以同时登录几台设备？",
+          "AI_FAQ_QUESTION_2": "每月的流量额度是多少？",
+          "AI_FAQ_QUESTION_3": "是否支持按年付费？",
+          "AI_FAQ_QUESTION_4": "旗舰版和团队版在游戏场景下有什么优势？",
+          "AI_FAQ_QUESTION_5": "订阅导入后无法连接怎么办？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "从设备数量、流量需求和计费周期三方面判断适合自己的套餐。",
+          "AI_FEATURES_TITLE": "选择前先了解",
+          "AI_FEATURE_TEXT_1": "基础版适合 3 台以内设备日常使用，旗舰版覆盖 5 台设备并提升流媒体与游戏体验，团队版面向 20 台设备的多终端场景。",
+          "AI_FEATURE_TEXT_2": "每月 100GB、300GB、1000GB 三档流量，按自然月重置。轻度浏览选基础版，追剧或频繁下载建议旗舰版以上。",
+          "AI_FEATURE_TEXT_3": "三档套餐均提供月付与年付价格，按年付费可折算为更低月均成本，长期使用更划算。",
+          "AI_FEATURE_TITLE_1": "设备数量",
+          "AI_FEATURE_TITLE_2": "流量额度",
+          "AI_FEATURE_TITLE_3": "计费周期",
+          "AI_GUIDE_INTRO": "先确定设备和流量需求，再选客户端完成订阅导入，整个过程大约几分钟。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "等雨停专注海外网络加速，提供基础版、旗舰版和团队版三档套餐，覆盖 3 到 20 台设备、每月 100GB 到 1000GB 流量。支持流媒体解锁、IPLC 专线及多平台客户端，按需选择月付或年付即可开始使用。",
+          "AI_HERO_SUBTITLE": "稳定线路，多设备加速",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 3 至 20 台设备",
+          "AI_HIGHLIGHT_2": "每月 100GB 至 1000GB 流量可选",
+          "AI_HIGHLIGHT_3": "支持月付与按年付两种周期",
+          "AI_PLANS_INTRO": "基础版每月 ¥15，100GB 流量、3 台设备；旗舰版每月 ¥35，300GB 流量、5 台设备，含 IPLC 专线和流媒体解锁；团队版每月 ¥85，1000GB 流量、20 台设备，带 VIP 高带宽节点。按年付分别为 ¥150、¥350、¥850。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据常用设备数量和每月流量消耗，在基础版、旗舰版或团队版中选定一档，并确定月付或年付。",
+          "AI_STEP_TEXT_2": "确认设备系统与网络环境满足客户端运行要求，查看订阅导入所需的配置说明。",
+          "AI_STEP_TEXT_3": "在对应客户端中导入订阅链接，选择节点并测试连接，确认可以正常访问目标服务。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置客户端订阅",
+          "AI_VISUAL_TITLE": "等雨停·多设备加速"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "zuwgmdg.cn",
+    "host": "zuwgmdg.cn"
+  },
+  "file_hashes": {
+    "index.html": "73e213c56136472bc5010e0e2b29657a0d64fcfd34c3e8dabfc36b966746ea68",
+    "sitemap.xml": "7a1ca855c6ac03fde642f07134508eb880a1f3a74bd8fd3619cfc95c8614246c",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "9c9496cb46253935102b99662fc0bb7b084e44828374893aa637fec4f28342fc",
+    "robots.txt": "f704d677e9a04aefb8e992bedf3f47720b20609d782d2d521e7267bb5f9f08c1",
+    "1eda6ed9da45afdd522ec8c842cba1ec.txt": "c28d4490930647b7b617598ed0fc18810b919ec5185d28d9772ba30bbdc2624c"
+  },
+  "revision": "70a5748174ac850ecb23ba631a29297fdb685e154c3ecaf1bb31b1bb09f5e36d"
+}
